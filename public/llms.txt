@@ -18,6 +18,8 @@
 
 ## 文章
 
+- [69 分钟交付 21,000 行代码：拆解 Matt Pocock 全流程 AI 工程实战](https://moyueheng.github.io/blog/ship-21k-lines-with-mattpocock-skills/)
+- [拆解 grilling Skill：Design Tree、非阻塞 Sub-agent 与完整工程联动](https://moyueheng.github.io/blog/grilling-skill-architecture/)
 - [AI 编程的核心不是 prompt，而是环境](https://moyueheng.github.io/blog/ai-coding-environment/)
 - [把知识管理从存储系统变成行动系统](https://moyueheng.github.io/blog/myhronos-action-system/)
 
